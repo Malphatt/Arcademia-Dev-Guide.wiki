@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="300" src="./Assets/rarcade.png" style="margin-bottom: 3rem;">
+  <img width="300" src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/rarcade.png" style="margin-bottom: 3rem;">
 </p>
 
 # Welcome to the Arcademia-Dev-Guide wiki!
