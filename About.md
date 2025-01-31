@@ -8,56 +8,23 @@ In 2022, the project was renamed to Arcademia and the project was opened up to a
 
 During the summer of 2024, this project was picked up by Matthew Freeman and the project was changed to a desktop launcher, self hosted on the arcade machines, in traditional arcade style. This meant that games could be developed using any technology that could run on a Windows machine.
 
-<br>
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Launcher_1.png" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Launcher_2.png" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Launcher_3.png" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Launcher_4.png" style="height: 100%;">
-    </div>
-</div>
-<br>
+| ![Image1](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Launcher_1.png) | ![Image2](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Launcher_2.png) |
+|---|---|
+| ![Image3](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Launcher_3.png) | ![Image4](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Launcher_4.png) |
 
 This desktop launcher includes an updater as well as a game launcher both developed by Matthew Freeman based on the design of Benjamin Williams' "arcade-ui-kiosk" project. The game launcher will update all games stored on a central database and will allow the user to select a game to play. The game will then be launched in full screen mode and will be controlled using the arcade machine's control scheme.
 
 Later on in 2024, one of the arcade machines was updated with a new design. This design was based on the original design of the arcade machines but were brought to life by adding colour. This re-design was lead by Matthew Freeman and Alex Dickinson. Which later on was funded by the School of Computer Science.
 
-<br>
-<div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;">
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine1_1.jpg" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine1_2.jpg" style="height: 100%;">
-    </div>
-</div>
-<div style="text-align: center; margin-top: 1rem;">
-    <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine1_3.jpg" style="height: 100%;">
-</div>
-<br>
+| ![Image1](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_1.jpg) | ![Image2](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_2.jpg) |
+|---|---|
+
+![Image3](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_3.jpg)
 
 In January 2025, the School of Engineering and Physical Sciences funded the project to redesign the second arcade machine. This was also lead by Matthew Freeman and Alex Dickinson, with the design by Alex Dickinson.
 
-<br>
-<div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;">
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine2_1.jpg" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine2_2.jpg" style="height: 100%;">
-    </div>
-    <div>
-        <img src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine Photos/Machine2_3.jpg" style="height: 100%;">
-    </div>
-</div>
-<br>
+| ![Image1](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine2_1.jpg) | ![Image2](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine2_2.jpg) | ![Image3](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine2_3.jpg) |
+|---|---|---|
 
 ## Future
 The future of the Arcademia project is to continue to develop games for the arcade machines. The project is open to all students and staff at the University of Lincoln and we are always looking for new games to add to the project. If you would like to submit a game to the project, please [Contact Us](Contact) and we will get back to you with more information.
