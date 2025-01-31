@@ -3,7 +3,7 @@ The arcade machines have a keyboard mapper which means that it will send both a 
 
 This page contains information about the control scheme of the arcade machine. If you are developing a game for the Arcademia project, you must follow this control scheme.
 
-If you are using Unity to develop your game, you can use the [Unity Input Actions File](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Arcademia.inputactions) provided in this repository to set up the controls for your game.
+If you are using Unity to develop your game, you can use the [Unity Input Actions File](https://github.com/Malphatt/Arcademia-Dev-Guide/blob/main/Arcademia.inputactions) provided in this repository to set up the controls for your game.
 
 ## Bindings
 Here is depicted the control scheme of the arcade machine. There are two joysticks and six buttons for each player (plus the start and exit buttons).
