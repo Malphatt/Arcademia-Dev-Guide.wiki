@@ -1,7 +1,7 @@
 # Controls
-The arcade machines have a keyboard mapper which means that it will send both a controller input and a keyboard input. It is important to note that you **must** use the keyboard input **ONLY** for the controls of your game.
-
 This page contains information about the control scheme of the arcade machine. If you are developing a game for the Arcademia project, you must follow this control scheme.
+
+The arcade machines have a keyboard mapper, which means that it will send both a controller input and a keyboard input. It is important to note that you **must** use the keyboard input **ONLY** for the controls of your game. If you wish to emulate this on your own computer for testing, I recommend installing [JoyToKey](https://joytokey.net/en/download) and following the control scheme below.
 
 If you are using Unity to develop your game, you can use the [Unity Input Actions File](https://github.com/Malphatt/Arcademia-Dev-Guide/blob/main/Arcademia.inputactions) provided in this repository to set up the controls for your game.
 
