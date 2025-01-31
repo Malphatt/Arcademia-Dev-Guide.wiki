@@ -19,7 +19,8 @@ Later on in 2024, one of the arcade machines was updated with a new design. This
 | ![Image1](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_1.jpg) | ![Image2](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_2.jpg) |
 |---|---|
 
-![Image3](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_3.jpg)
+| ![Image3](https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/Machine%20Photos/Machine1_3.jpg) |
+|---|
 
 In January 2025, the School of Engineering and Physical Sciences funded the project to redesign the second arcade machine. This was also lead by Matthew Freeman and Alex Dickinson, with the design by Alex Dickinson.
 
