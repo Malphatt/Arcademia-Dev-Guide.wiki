@@ -1,2 +1,2 @@
-Arcademia 2025<br>
+Arcademia <script>document.write(/\d{4}/.exec(Date())[0])</script><br>
 [GitHub @Malphatt](https://github.com/Malphatt) | [CSS](https://linktr.ee/uolcssfull) | [intLab](https://www.intlab.co.uk) | [University of Lincoln](https://www.lincoln.ac.uk)
