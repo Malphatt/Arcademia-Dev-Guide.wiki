@@ -71,8 +71,8 @@ This is the official team behind the Arcademia project. The team is responsible 
     | Games          | Date       |
     |----------------|------------|
     |  Astrova       | 08/12/2024 |
-    |  Bunny Hop     | 22/11/2024 |
     |  Bubble Blower | 02/02/2025 |
+    |  Bunny Hop     | 22/11/2024 |
 </p>
 
 <img width="50" src="https://avatars.githubusercontent.com/u/61739684?v=4" align="left" style="margin: 1rem;">
