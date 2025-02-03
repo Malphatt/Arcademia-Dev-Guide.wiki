@@ -68,10 +68,21 @@ This is the official team behind the Arcademia project. The team is responsible 
 
 - [Sallow (@TM1066)](https://github.com/TM1066)
 
-    | Games       | Date       |
-    |-------------|------------|
-    |  Astrova    | 08/12/2024 |
-    |  Bunny Hop  | 22/11/2024 |
+    | Games          | Date       |
+    |----------------|------------|
+    |  Astrova       | 08/12/2024 |
+    |  Bunny Hop     | 22/11/2024 |
+    |  Bubble Blower | 02/02/2025 |
+</p>
+
+<img width="50" src="https://avatars.githubusercontent.com/u/61739684?v=4" align="left" style="margin: 1rem;">
+<p style="margin-top: 3rem;">
+
+- [Lewis Chip (@LChip2002)](https://github.com/LChip2002)
+
+    | Games        | Date       |
+    |--------------|------------|
+    |  Bubble Jump | 03/02/2025 |
 </p>
 
 ---
