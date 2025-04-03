@@ -1,5 +1,5 @@
 # Contact
-If you have any questions about the project, or if you would like to submit a game to the project, please feel free to contact us using the information below.
+If you have any questions about the project, or if you would like to submit a game, please feel free to contact us using the information below.
 
 Email: [help@socstech.support](mailto:help@socstech.support)
 
