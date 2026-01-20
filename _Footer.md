@@ -1,2 +1,2 @@
-**Arcademia 2025<br>**
+**Arcademia 2026<br>**
 **[GitHub @Malphatt](https://github.com/Malphatt) | [CSS](https://linktr.ee/uolcomputerscience) | [intLab](https://www.intlab.co.uk) | [University of Lincoln](https://www.lincoln.ac.uk)**
