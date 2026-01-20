@@ -11,6 +11,8 @@ Here is depicted the control scheme of the arcade machine. There are two joystic
     <img width="500" src="https://raw.githubusercontent.com/Malphatt/Arcademia-Dev-Guide/refs/heads/main/Assets/ButtonBoard.png" style="margin-top: 1rem;">
 </p>
 
+It is also worth noting that the Arcade Machines in South Africa (Vaal and Potch) don't have a Start Button, so there is no need to listen for those button inputs in your game. Instead of the standard Input Actions provided above, I recommend using [the ZA version](https://github.com/Malphatt/Arcademia-Dev-Guide/blob/main/Arcademia%20ZA.inputactions).
+
 ### Joysticks
 | Direction | Player 1       | Player 2 |
 |-----------|----------------|----------|
