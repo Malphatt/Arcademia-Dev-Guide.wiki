@@ -1,5 +1,7 @@
 # About
-The Arcademia project is a collection of games developed by students and staff at the University of Lincoln. These games are then showcased in the university's arcade machines for everyone to play.
+Arcademia is an external organisation inspired by the University of Lincoln's Research Arcade project. It has had game jams hosted by the CSS to encourage people to create arcade games and showcase them in a public area.
+
+Our aim is to unite organisations from around the world to create arcade games during our annual game jams (Arcademia Jam).
 
 ## History
 The Research Arcade project was started in 2018 by Dr. Chris Headleand and Benjamim Williams. At the time, the project was called the Research Arcade and at this time there was only one game available to play on the arcade machine. The game was called "Adi's Maze Unlimited" and was developed by Benjamin Williams. This was made as a research project to collect data on the [impact of gendered representation on player preferences](https://diglib.eg.org/server/api/core/bitstreams/96cfa0f3-4030-4a5f-a952-14b0c865c1a8/content).
@@ -28,4 +30,4 @@ In January 2025, the School of Engineering and Physical Sciences funded the proj
 |---|---|---|
 
 ## Future
-The future of the Arcademia project is to continue to develop games for the arcade machines. The project is open to all students and staff at the University of Lincoln and we are always looking for new games to add to the project. If you would like to submit a game to the project, please [Contact Us](Contact) and we will get back to you with more information.
+We will continue to expand our reach to as many academic institutions as we can to form a strong community passion of creating games. If you would like to submit a game to the project, or have other queries about this please [Contact Us](Contact).
